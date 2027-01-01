@@ -110,3 +110,7 @@ SWEEP_SCAN_REAL=1 cargo test real_app_scan_smoke -- --nocapture
 - Name-based matching can miss data stored under an unrelated folder name, or need review when an app uses a very generic name. Reviewing the checklist before removing is recommended.
 - A running app is flagged, but Sweep does not force-quit it.
 - Permanent deletion and files protected by macOS require the appropriate permissions; partial outcomes are reported item by item.
+
+## License
+
+[MIT](LICENSE)

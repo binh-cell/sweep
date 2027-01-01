@@ -2,6 +2,7 @@
   "name": "sweep",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Sweep — a native macOS uninstaller built with Rust and Tauri.",
   "scripts": {
     "tauri": "tauri",
