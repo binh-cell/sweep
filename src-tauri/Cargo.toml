@@ -3,6 +3,7 @@ name = "sweep"
 version = "1.0.0"
 description = "A native macOS uninstaller that finds an app's related files and removes them."
 authors = ["Sweep"]
+license = "MIT"
 edition = "2021"
 
 [lib]
